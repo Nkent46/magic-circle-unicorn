@@ -2,7 +2,7 @@
 
 *Lunaria — The Rainbow Grimoire*
 
-**[Download the game · 13,292 bytes](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip)** · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf)
+**[Download the game · 13,292 bytes](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip)** · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [License / ライセンス](LICENSE.md)
 
 <p align="center">
   <a href="docs/play/title.webp"><img src="docs/play/title.webp" width="49%" alt="Luna under the rainbow bridge · 虹の橋と魔法使いルナ"></a>
@@ -187,3 +187,15 @@ The checked-in game archive is **13,292 / 13,312 bytes**, with **20 bytes** to s
 An independent project built around the js13kGames 2026 theme *Unicorns and Rainbows* and the Desktop size limit. The game uses Canvas 2D for perspective drawing and Web Audio for music and effects.
 
 Original idea / 原案 **Kent** · Game design and development / ゲームデザイン・開発 **Astra**
+
+## License / ライセンス
+
+本作を参考にしたら、作品のクレジットに次のように一言添えてください。
+
+> 本作は『Magic Circle Unicorn』を参考にしました。
+
+商用利用・改変・再配布も自由です。本作やそのコード・素材を利用した作品を公開・配布する際の条件は、参考元の明記だけです。アイデアや遊び方だけを参考にした場合の表記は任意です。[利用許諾の全文](LICENSE.md)
+
+Commercial use, modification and redistribution are welcome. The [license](LICENSE.md) requires only a credit when publishing or distributing work that uses the game, code or assets. If you took inspiration from the gameplay alone, we would appreciate the same credit.
+
+> Inspired by Magic Circle Unicorn.
