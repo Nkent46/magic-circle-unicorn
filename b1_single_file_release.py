@@ -1,7 +1,7 @@
 from collections import Counter
 from io import BytesIO
 from pathlib import Path
-from zipfile import ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 import re
 import sys
 import zlib
@@ -620,7 +620,23 @@ def package_html(data,compressed):
             raise ValueError('ZIP byte mismatch')
     return package
 
+def licensed_archive(package,data,terms):
+    output = BytesIO(package)
+    with ZipFile(output,'a') as archive:
+        info = ZipInfo('LICENSE.md',(2026,12,21,0,0,0))
+        info.create_system = 0
+        info.external_attr = 0o100644 << 16
+        archive.writestr(info,terms,compress_type=ZIP_DEFLATED,compresslevel=9)
+    with ZipFile(output) as check:
+        if (check.namelist()!=['index.html','LICENSE.md'] or
+                check.read('index.html')!=data or check.read('LICENSE.md')!=terms):
+            raise ValueError('Licensed ZIP byte mismatch')
+    return output.getvalue()
+
 def build():
+    terms = (root/'LICENSE.md').read_text('utf8').encode('utf8')
+    if not terms.strip():
+        raise SystemExit('LICENSE.md is empty')
     sources = sorted(root.glob('a*.js'))
     code = '\n'.join(file.read_text('utf8') for file in sources)
     package = None
@@ -631,7 +647,7 @@ def build():
         archive = package_html(candidate,deflate(groups))
         if package is None or len(archive) < len(package):
             body, data, package = script, candidate, archive
-    print('JS',len(code),'Compact',len(body),'ZIP',len(package),'Available',13312-len(package))
+    print('JS',len(code),'Compact',len(body),'Game-only ZIP (bytes)',len(package),'Available',13312-len(package))
     if '--report' in sys.argv:
         for file in sources:
             print(file.name,len(zlib.compress(compact(file.read_text('utf8')).encode(),9)))
@@ -639,7 +655,9 @@ def build():
         raise SystemExit('13 KiB exceeded')
     (root/'index.html').write_bytes(data)
     if len(package)<=13312:
-        (root/'magic-circle-unicorn.zip').write_bytes(package)
+        release = licensed_archive(package,data,terms)
+        (root/'magic-circle-unicorn-with-license.zip').write_bytes(release)
+        print('ZIP with MIT License (bytes)',len(release))
 
 if __name__ == '__main__':
     build()

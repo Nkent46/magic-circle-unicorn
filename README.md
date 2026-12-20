@@ -2,7 +2,7 @@
 
 *Lunaria — The Rainbow Grimoire*
 
-**[Download game + MIT License / MIT同梱版](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn-with-license.zip)** · [13,292 B ZIP / 容量証明](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip) · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [MIT License](LICENSE.md) · [配信・クレジット](#license--ライセンス)
+**[Download game + MIT License / MIT同梱版](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn-with-license.zip)** · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [MIT License](LICENSE.md) · [配信・クレジット](#license--ライセンス)
 
 <p align="center">
   <a href="docs/play/title.webp"><img src="docs/play/title.webp" width="49%" alt="Luna under the rainbow bridge · 虹の橋と魔法使いルナ"></a>
@@ -161,28 +161,24 @@ Here the two runes take one spell each. A wider circle can cover several at once
 
 ## Build
 
-**To play, use the ZIP above.** To rebuild from source, download the repository or clone it. Run [`b1_single_file_release.py`](b1_single_file_release.py) in the repository root with **Python 3.12**. It uses only the standard library.
+**To play, download the game at the top of this page.** To build it, clone the repository or use **Code → Download ZIP**. Run [the build script](b1_single_file_release.py) with Python 3.12 in the folder containing all 12 `a*.js` files and [LICENSE.md](LICENSE.md). Only the Python standard library is needed.
 
-**ソースから作り直す場合**は、リポジトリ一式を取得し、12本の `a*.js` と [ビルド用の Python ファイル](b1_single_file_release.py) があるフォルダで次のコマンドを実行してください。追加パッケージは不要です。
+プレイにはページ上部のMIT同梱版をお使いください。ソースからビルドする場合は、リポジトリをクローンするか、「Code → Download ZIP」で一式を取得して展開します。`a*.js` 12本と `LICENSE.md` があるフォルダで、Python 3.12 を使って次のコマンドを実行します。追加パッケージは不要です。
 
 ```sh
 python b1_single_file_release.py
 ```
 
-On Windows you can also run `py -3.12 b1_single_file_release.py`. The script combines the JavaScript files in filename order and writes both outputs in the same directory. It overwrites existing copies.
+On Windows, `py -3.12 b1_single_file_release.py` also works. The script writes both files in the same folder, replacing any previous build.
 
 | Output / 生成物 | Contents / 内容 |
 | --- | --- |
-| `index.html` | Standalone game · ブラウザで開くゲーム本体 |
-| `magic-circle-unicorn.zip` | Only `index.html` at the archive root · ゲーム本体だけを収めた容量証明用 ZIP |
+| `index.html` | Standalone game for local play · 手元のブラウザで開くゲーム本体 |
+| `magic-circle-unicorn-with-license.zip` | **14,012 B** · `index.html` and the full MIT license (`LICENSE.md`) · ゲーム本体とMITライセンス全文を同梱した配布版 |
 
-The [size verification ZIP](magic-circle-unicorn.zip) is **13,292 / 13,312 bytes**, with **20 bytes** to spare. The size limit applies to that single-file ZIP. The separate player download includes the license and is larger. GitHub’s **Code → Download ZIP** includes the source, the design documents and the images in this guide.
+**Size check.** The build measures a ZIP containing only `index.html` in memory. It uses **13,292 of 13,312 bytes**, leaving 20 bytes. The only ZIP written to disk is the larger download with the license.
 
-容量の確認には、証明用の `magic-circle-unicorn.zip` を使います。GitHub の「Code → Download ZIP」は、ソース・設計書・遊び方の画像を含むリポジトリ全体です。
-
-The [player download](magic-circle-unicorn-with-license.zip) contains the same `index.html` plus [LICENSE.md](LICENSE.md). To reproduce its contents, add `LICENSE.md` at the root of a copy of the size verification ZIP.
-
-[通常配布版](magic-circle-unicorn-with-license.zip)は、証明用 ZIP のコピーの直下にMITライセンス全文を記した `LICENSE.md` を加えたものです。ゲーム本体の `index.html` は両方とも同一です。
+**容量の確認**では、`index.html` 単体をメモリ上でZIPに圧縮し、**13,312 バイト中 13,292 バイト**（残り20バイト）と表示します。ファイルとして保存するZIPは、MITライセンスを含む **14,012 バイト** の配布版だけです。
 
 ## Design / 設計
 
