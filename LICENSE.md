@@ -20,6 +20,14 @@
 
 独自に制作した作品でも、同じように参考元をクレジットに記載していただけるとうれしいです。法令上許諾が不要な利用については、任意のお願いです。
 
+### 無保証・免責
+
+本作、ソースコードおよび素材は、現状のまま提供します。法令で義務付けられる場合を除き、制作者、権利者および配布者は、不具合のない動作、特定の環境での動作、商品性、特定の目的への適合性、第三者の権利を侵害しないことを含め、明示・黙示を問わず一切の保証をしません。
+
+法令が認める範囲で、制作者、権利者および配布者は、本作、ソースコードまたは素材の利用、利用不能、改変または再配布により生じた損害（データの消失、機器の不具合、逸失利益を含みます）について、契約責任、不法行為責任その他の請求の根拠を問わず、責任を負いません。
+
+この免責は、故意または重大な過失による損害、日本の消費者契約法が適用される消費者契約における事業者の損害賠償責任、その他法令上免除できない責任には適用されません。
+
 ## English
 
 ### Streams and videos are welcome
@@ -39,3 +47,11 @@ That one line is enough. You do not need to name the creators, provide a link, i
 **If you drew on the ideas or gameplay alone**
 
 We would appreciate the same credit in independently created works. This is a voluntary request for uses that require no permission under applicable law.
+
+### Disclaimer of warranties and limitation of liability
+
+The creators, rights holders and distributors provide the game, source code and assets as they are. Except where required by law, they give no express or implied warranties, including warranties of error-free operation, compatibility, merchantability, fitness for a particular purpose or non-infringement of third-party rights.
+
+To the extent permitted by law, the creators, rights holders and distributors accept no liability for damages arising from use, inability to use, modification or redistribution of the game, source code or assets. This includes loss of data, equipment malfunction and lost profits, regardless of whether a claim arises in contract, tort or otherwise.
+
+This exclusion does not apply to damages caused by intentional misconduct or gross negligence, a business operator’s liability for damages under a consumer contract governed by Japan’s Consumer Contract Act, or any other liability that the law does not allow the parties to exclude.

@@ -2,7 +2,7 @@
 
 *Lunaria — The Rainbow Grimoire*
 
-**[Download the game · 13,292 bytes](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip)** · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [License / 配信・利用許諾](LICENSE.md)
+**[Download game + license / 免責条項同梱版](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn-with-license.zip)** · [13,292 B ZIP / 容量証明](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip) · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [License / 配信・利用許諾](LICENSE.md)
 
 <p align="center">
   <a href="docs/play/title.webp"><img src="docs/play/title.webp" width="49%" alt="Luna under the rainbow bridge · 虹の橋と魔法使いルナ"></a>
@@ -17,7 +17,7 @@ A 2.5D desktop bullet hell game with seven gardens, 35 boss health bars and 26 n
 
 [Drawing spells](#draw-your-first-spell) · [Dodging attacks](#read-the-boss) · [Breaking the shield](#break-the-shield)
 
-Extract [`magic-circle-unicorn.zip`](magic-circle-unicorn.zip) and open the **`index.html` inside** in Chrome or Firefox. The entire game runs offline. You only need a keyboard and a browser.
+Extract the [game and license ZIP](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn-with-license.zip) and open the **`index.html` inside** in Chrome or Firefox. The entire game runs offline. You only need a keyboard and a browser.
 
 On the title screen, press **Q** to cycle through Normal, Hard and Easy. Use **← / →** to choose a garden and press **Enter** to start. Try the first garden on Easy to learn both spells.
 
@@ -91,7 +91,7 @@ Here the two runes take one spell each. A wider circle can cover several at once
 
 [魔法陣の描き方](#動きながら魔法陣を描く) · [攻撃のよけ方](#予告を見て逃げ方を選ぶ) · [封印の解き方](#金の印を消して封印を解く)
 
-[ゲーム用 ZIP をダウンロード](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip)して展開し、中の **`index.html`** を Chrome または Firefox で開きます。**プレイにビルドは不要です。** タイトルで **Q** を押すと Normal → Hard → Easy と切り替わります。左右キーで庭園を選び、**Enter** で開始します。
+[ゲームと利用許諾・免責条項の同梱版をダウンロード](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn-with-license.zip)して展開し、中の **`index.html`** を Chrome または Firefox で開きます。**プレイにビルドは不要です。** タイトルで **Q** を押すと Normal → Hard → Easy と切り替わります。左右キーで庭園を選び、**Enter** で開始します。
 
 最初は **Z** を押し続け、人型の追尾弾で敵を倒しながら、方向キーか WASD で移動してみてください。弾が足元に届く直前に **Space** でジャンプ。広く逃げたいときは **Shift** を一度押してユニコーンに変身し、移動方向に **Space** でダッシュします。白馬の射撃は直線です。
 
@@ -174,11 +174,15 @@ On Windows you can also run `py -3.12 b1_single_file_release.py`. The script com
 | Output / 生成物 | Contents / 内容 |
 | --- | --- |
 | `index.html` | Standalone game · ブラウザで開くゲーム本体 |
-| `magic-circle-unicorn.zip` | Only `index.html` at the archive root · ゲーム本体だけを収めた配布用 ZIP |
+| `magic-circle-unicorn.zip` | Only `index.html` at the archive root · ゲーム本体だけを収めた容量証明用 ZIP |
 
-The checked-in game archive is **13,292 / 13,312 bytes**, with **20 bytes** to spare. The size limit applies to the game ZIP. GitHub’s **Code → Download ZIP** includes the source, the design documents and the images in this guide.
+The [size verification ZIP](magic-circle-unicorn.zip) is **13,292 / 13,312 bytes**, with **20 bytes** to spare. The size limit applies to that single-file ZIP. The separate player download includes the license and is larger. GitHub’s **Code → Download ZIP** includes the source, the design documents and the images in this guide.
 
-容量の確認には、ゲーム用の `magic-circle-unicorn.zip` を使います。GitHub の「Code → Download ZIP」は、ソース・設計書・遊び方の画像を含むリポジトリ全体です。
+容量の確認には、証明用の `magic-circle-unicorn.zip` を使います。GitHub の「Code → Download ZIP」は、ソース・設計書・遊び方の画像を含むリポジトリ全体です。
+
+The [player download](magic-circle-unicorn-with-license.zip) contains the same `index.html` plus [LICENSE.md](LICENSE.md). To reproduce its contents, add `LICENSE.md` at the root of a copy of the size verification ZIP.
+
+[通常配布版](magic-circle-unicorn-with-license.zip)は、証明用 ZIP のコピーの直下に利用許諾と免責条項を記した `LICENSE.md` を加えたものです。ゲーム本体の `index.html` は両方とも同一です。
 
 ## Design / 設計
 
@@ -205,3 +209,9 @@ Original idea / 原案 **Kent** · Game design and development / ゲームデザ
 Commercial use, modification and redistribution are welcome. The [license](LICENSE.md) requires only a credit when publishing or distributing work that uses the game, code or assets. If you took inspiration from the gameplay alone, we would appreciate the same credit.
 
 > Inspired by Magic Circle Unicorn.
+
+### 無保証・免責 / Warranty and liability
+
+本作・コード・素材は現状のまま提供します。無保証と免責の範囲、故意・重過失や消費者契約などの例外は[利用許諾の免責条項](LICENSE.md#無保証免責)をご覧ください。
+
+The game, code and assets are provided as they are. See the [warranty and liability terms](LICENSE.md#disclaimer-of-warranties-and-limitation-of-liability) for the scope and exceptions.
