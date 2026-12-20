@@ -2,7 +2,7 @@
 
 *Lunaria — The Rainbow Grimoire*
 
-**[Download the game · 13,292 bytes](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip)** · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [License / ライセンス](LICENSE.md)
+**[Download the game · 13,292 bytes](https://github.com/Nkent46/magic-circle-unicorn/raw/refs/heads/main/magic-circle-unicorn.zip)** · [How to play](#how-to-play) · [日本語で遊び方を読む](#遊び方) · [Build](#build) · [Design PDF](PLAN.pdf) · [日本語設計書](PLAN_JPN.pdf) · [License / 配信・利用許諾](LICENSE.md)
 
 <p align="center">
   <a href="docs/play/title.webp"><img src="docs/play/title.webp" width="49%" alt="Luna under the rainbow bridge · 虹の橋と魔法使いルナ"></a>
@@ -190,11 +190,17 @@ Original idea / 原案 **Kent** · Game design and development / ゲームデザ
 
 ## License / ライセンス
 
-本作を参考にしたら、作品のクレジットに次のように一言添えてください。
+**配信・動画投稿は大歓迎です。** 実況あり・なしを問わず、ライブ配信、プレイ動画、攻略・レビュー動画、ショート動画、配信アーカイブの公開・収益化は自由です。事前連絡・許可申請・クレジット表記は不要です。
+
+**Streams and videos are welcome.** You may publish and monetize livestreams, gameplay videos, guides, reviews, short clips and stream archives, with or without commentary. No prior contact, individual permission or credit is required for these streams and videos.
+
+### ゲーム本体・コード・素材の利用 / Reusing the game, code or assets
+
+本作やそのコード・素材を利用した作品を公開・配布する場合は、クレジットに次のように一言添えてください。
 
 > 本作は『Magic Circle Unicorn』を参考にしました。
 
-商用利用・改変・再配布も自由です。本作やそのコード・素材を利用した作品を公開・配布する際の条件は、参考元の明記だけです。アイデアや遊び方だけを参考にした場合の表記は任意です。[利用許諾の全文](LICENSE.md)
+商用利用・改変・再配布も自由です。条件は参考元の明記だけです。アイデアや遊び方だけを参考にした場合の表記は任意です。[利用許諾の全文](LICENSE.md)
 
 Commercial use, modification and redistribution are welcome. The [license](LICENSE.md) requires only a credit when publishing or distributing work that uses the game, code or assets. If you took inspiration from the gameplay alone, we would appreciate the same credit.
 
